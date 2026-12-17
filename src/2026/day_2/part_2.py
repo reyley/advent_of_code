@@ -13,7 +13,9 @@ color_map = {
 
 def rearrange_line(line):
     c = Counter(line)
-    new_line = "r"*c["r"] + "v"*c["v"] + "b"*c["b"] + "g"*c["g"] + "y"*c["y"] + "o"*c["o"]
+    new_line = ""
+    for ch in "rvbgyo":
+        new_line += ch*c[ch]
     return new_line
 
 def main(example=False):
